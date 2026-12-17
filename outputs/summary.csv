@@ -1,0 +1,7 @@
+source,vendor,invoice_number,issue_date,due_date,currency,line_items,subtotal,tax,discount,total,tax_rate_inferred_pct,verdict,aging_bucket,days_overdue
+01-techsupply-pkr.txt,TechSupply Pakistan (Pvt) Ltd,INV-2026-1001,2026-12-01,2026-12-31,PKR,3,19900.0,3582.0,,23482.0,18.0,PASS,current,0
+02-cloudhost-usd.txt,CloudHost Inc,INV-2045,2026-12-05,2027-01-04,USD,2,150.0,0.0,10.0,140.0,0.0,PASS,current,0
+03-techsupply-duplicate.txt,TechSupply Pakistan (Pvt) Ltd,INV-2026-1001,2026-12-01,2026-12-31,PKR,3,19900.0,3582.0,,23482.0,18.0,PASS,current,0
+04-gulf-logistics-aed.txt,Gulf Logistics LLC,INV-GL-778,2026-11-10,2026-11-25,AED,2,5300.0,265.0,,5900.0,5.0,FAIL,1-30 days overdue,22
+05-printworks-overdue.txt,PrintWorks Studio,PW-091,2026-09-15,2026-09-30,PKR,2,35000.0,6300.0,,41300.0,18.0,PASS,60+ days overdue,78
+06-eurosoft-eur.txt,EuroSoft GmbH,ES-2026-441,2026-12-10,2027-01-09,EUR,2,570.0,108.3,20.0,658.3,19.0,PASS,current,0

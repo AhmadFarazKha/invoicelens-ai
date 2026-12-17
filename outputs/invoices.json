@@ -1,0 +1,422 @@
+{
+  "reference_date": "2026-12-17",
+  "invoices": [
+    {
+      "invoice": {
+        "source": "01-techsupply-pkr.txt",
+        "vendor": "TechSupply Pakistan (Pvt) Ltd",
+        "invoice_number": "INV-2026-1001",
+        "issue_date": "2026-12-01",
+        "due_date": "2026-12-31",
+        "currency": "PKR",
+        "line_items": [
+          {
+            "description": "Wireless Mouse",
+            "quantity": 2.0,
+            "unit_price": 2500.0,
+            "amount": 5000.0
+          },
+          {
+            "description": "Mechanical Keyboard",
+            "quantity": 1.0,
+            "unit_price": 12500.0,
+            "amount": 12500.0
+          },
+          {
+            "description": "USB-C Cable",
+            "quantity": 3.0,
+            "unit_price": 800.0,
+            "amount": 2400.0
+          }
+        ],
+        "subtotal": 19900.0,
+        "tax": 3582.0,
+        "tax_rate_stated": 18.0,
+        "discount": null,
+        "total": 23482.0
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "check": "line 1 qty x unit price",
+          "status": "OK",
+          "expected": 5000.0,
+          "stated": 5000.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line 2 qty x unit price",
+          "status": "OK",
+          "expected": 12500.0,
+          "stated": 12500.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line 3 qty x unit price",
+          "status": "OK",
+          "expected": 2400.0,
+          "stated": 2400.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line items sum vs subtotal",
+          "status": "OK",
+          "expected": 19900.0,
+          "stated": 19900.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "subtotal + tax - discount vs total",
+          "status": "OK",
+          "expected": 23482.0,
+          "stated": 23482.0,
+          "discrepancy": 0.0
+        }
+      ],
+      "tax_rate_inferred": 18.0,
+      "aging_bucket": "current",
+      "days_overdue": 0
+    },
+    {
+      "invoice": {
+        "source": "02-cloudhost-usd.txt",
+        "vendor": "CloudHost Inc",
+        "invoice_number": "INV-2045",
+        "issue_date": "2026-12-05",
+        "due_date": "2027-01-04",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Cloud server (monthly)",
+            "quantity": 1.0,
+            "unit_price": 120.0,
+            "amount": 120.0
+          },
+          {
+            "description": "Backup storage",
+            "quantity": 2.0,
+            "unit_price": 15.0,
+            "amount": 30.0
+          }
+        ],
+        "subtotal": 150.0,
+        "tax": 0.0,
+        "tax_rate_stated": 0.0,
+        "discount": 10.0,
+        "total": 140.0
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "check": "line 1 qty x unit price",
+          "status": "OK",
+          "expected": 120.0,
+          "stated": 120.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line 2 qty x unit price",
+          "status": "OK",
+          "expected": 30.0,
+          "stated": 30.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line items sum vs subtotal",
+          "status": "OK",
+          "expected": 150.0,
+          "stated": 150.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "subtotal + tax - discount vs total",
+          "status": "OK",
+          "expected": 140.0,
+          "stated": 140.0,
+          "discrepancy": 0.0
+        }
+      ],
+      "tax_rate_inferred": 0.0,
+      "aging_bucket": "current",
+      "days_overdue": 0
+    },
+    {
+      "invoice": {
+        "source": "03-techsupply-duplicate.txt",
+        "vendor": "TechSupply Pakistan (Pvt) Ltd",
+        "invoice_number": "INV-2026-1001",
+        "issue_date": "2026-12-01",
+        "due_date": "2026-12-31",
+        "currency": "PKR",
+        "line_items": [
+          {
+            "description": "Wireless Mouse",
+            "quantity": 2.0,
+            "unit_price": 2500.0,
+            "amount": 5000.0
+          },
+          {
+            "description": "Mechanical Keyboard",
+            "quantity": 1.0,
+            "unit_price": 12500.0,
+            "amount": 12500.0
+          },
+          {
+            "description": "USB-C Cable",
+            "quantity": 3.0,
+            "unit_price": 800.0,
+            "amount": 2400.0
+          }
+        ],
+        "subtotal": 19900.0,
+        "tax": 3582.0,
+        "tax_rate_stated": 18.0,
+        "discount": null,
+        "total": 23482.0
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "check": "line 1 qty x unit price",
+          "status": "OK",
+          "expected": 5000.0,
+          "stated": 5000.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line 2 qty x unit price",
+          "status": "OK",
+          "expected": 12500.0,
+          "stated": 12500.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line 3 qty x unit price",
+          "status": "OK",
+          "expected": 2400.0,
+          "stated": 2400.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line items sum vs subtotal",
+          "status": "OK",
+          "expected": 19900.0,
+          "stated": 19900.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "subtotal + tax - discount vs total",
+          "status": "OK",
+          "expected": 23482.0,
+          "stated": 23482.0,
+          "discrepancy": 0.0
+        }
+      ],
+      "tax_rate_inferred": 18.0,
+      "aging_bucket": "current",
+      "days_overdue": 0
+    },
+    {
+      "invoice": {
+        "source": "04-gulf-logistics-aed.txt",
+        "vendor": "Gulf Logistics LLC",
+        "invoice_number": "INV-GL-778",
+        "issue_date": "2026-11-10",
+        "due_date": "2026-11-25",
+        "currency": "AED",
+        "line_items": [
+          {
+            "description": "Freight handling",
+            "quantity": 1.0,
+            "unit_price": 4000.0,
+            "amount": 4000.0
+          },
+          {
+            "description": "Customs clearance",
+            "quantity": 2.0,
+            "unit_price": 650.0,
+            "amount": 1300.0
+          }
+        ],
+        "subtotal": 5300.0,
+        "tax": 265.0,
+        "tax_rate_stated": 5.0,
+        "discount": null,
+        "total": 5900.0
+      },
+      "verdict": "FAIL",
+      "checks": [
+        {
+          "check": "line 1 qty x unit price",
+          "status": "OK",
+          "expected": 4000.0,
+          "stated": 4000.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line 2 qty x unit price",
+          "status": "OK",
+          "expected": 1300.0,
+          "stated": 1300.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line items sum vs subtotal",
+          "status": "OK",
+          "expected": 5300.0,
+          "stated": 5300.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "subtotal + tax - discount vs total",
+          "status": "FAIL",
+          "expected": 5565.0,
+          "stated": 5900.0,
+          "discrepancy": 335.0
+        }
+      ],
+      "tax_rate_inferred": 5.0,
+      "aging_bucket": "1-30 days overdue",
+      "days_overdue": 22
+    },
+    {
+      "invoice": {
+        "source": "05-printworks-overdue.txt",
+        "vendor": "PrintWorks Studio",
+        "invoice_number": "PW-091",
+        "issue_date": "2026-09-15",
+        "due_date": "2026-09-30",
+        "currency": "PKR",
+        "line_items": [
+          {
+            "description": "Brochures A4",
+            "quantity": 500.0,
+            "unit_price": 40.0,
+            "amount": 20000.0
+          },
+          {
+            "description": "Vinyl Banners",
+            "quantity": 4.0,
+            "unit_price": 3750.0,
+            "amount": 15000.0
+          }
+        ],
+        "subtotal": 35000.0,
+        "tax": 6300.0,
+        "tax_rate_stated": 18.0,
+        "discount": null,
+        "total": 41300.0
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "check": "line 1 qty x unit price",
+          "status": "OK",
+          "expected": 20000.0,
+          "stated": 20000.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line 2 qty x unit price",
+          "status": "OK",
+          "expected": 15000.0,
+          "stated": 15000.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line items sum vs subtotal",
+          "status": "OK",
+          "expected": 35000.0,
+          "stated": 35000.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "subtotal + tax - discount vs total",
+          "status": "OK",
+          "expected": 41300.0,
+          "stated": 41300.0,
+          "discrepancy": 0.0
+        }
+      ],
+      "tax_rate_inferred": 18.0,
+      "aging_bucket": "60+ days overdue",
+      "days_overdue": 78
+    },
+    {
+      "invoice": {
+        "source": "06-eurosoft-eur.txt",
+        "vendor": "EuroSoft GmbH",
+        "invoice_number": "ES-2026-441",
+        "issue_date": "2026-12-10",
+        "due_date": "2027-01-09",
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Software Licence",
+            "quantity": 5.0,
+            "unit_price": 90.0,
+            "amount": 450.0
+          },
+          {
+            "description": "Support Plan",
+            "quantity": 1.0,
+            "unit_price": 120.0,
+            "amount": 120.0
+          }
+        ],
+        "subtotal": 570.0,
+        "tax": 108.3,
+        "tax_rate_stated": 19.0,
+        "discount": 20.0,
+        "total": 658.3
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "check": "line 1 qty x unit price",
+          "status": "OK",
+          "expected": 450.0,
+          "stated": 450.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line 2 qty x unit price",
+          "status": "OK",
+          "expected": 120.0,
+          "stated": 120.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "line items sum vs subtotal",
+          "status": "OK",
+          "expected": 570.0,
+          "stated": 570.0,
+          "discrepancy": 0.0
+        },
+        {
+          "check": "subtotal + tax - discount vs total",
+          "status": "OK",
+          "expected": 658.3,
+          "stated": 658.3,
+          "discrepancy": 0.0
+        }
+      ],
+      "tax_rate_inferred": 19.0,
+      "aging_bucket": "current",
+      "days_overdue": 0
+    }
+  ],
+  "duplicates": [
+    {
+      "type": "exact vendor+number",
+      "key": [
+        "techsupply pakistan (pvt) ltd",
+        "inv-2026-1001"
+      ],
+      "invoices": [
+        0,
+        2
+      ]
+    }
+  ]
+}

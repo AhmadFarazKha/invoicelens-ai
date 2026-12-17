@@ -1,0 +1,23 @@
+{
+  "reference_date": "2026-12-17",
+  "invoices_parsed": 6,
+  "fields_extracted": 106,
+  "line_items_extracted": 14,
+  "currencies": [
+    "AED",
+    "EUR",
+    "PKR",
+    "USD"
+  ],
+  "verdicts": {
+    "PASS": 5,
+    "FAIL": 1
+  },
+  "duplicates_found": 1,
+  "aging": {
+    "current": 4,
+    "1-30 days overdue": 1,
+    "60+ days overdue": 1
+  },
+  "parse_and_validate_runtime_ms": 11.0
+}
