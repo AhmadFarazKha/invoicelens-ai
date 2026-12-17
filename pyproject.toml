@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoicelens-ai"
+version = "1.0.0"
+description = "Invoice text in, structured validated finance data out: parsing, arithmetic validation, duplicate detection and aging."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+
+[project.scripts]
+invoicelens = "invoicelens.cli:main"
+
+[tool.setuptools]
+packages = ["invoicelens"]

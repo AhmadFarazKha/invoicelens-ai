@@ -1,0 +1,4 @@
+# Core parser/validation: Python standard library only, zero dependencies.
+# Optional, only for the demo chart + CLI screenshot rendering:
+matplotlib>=3.5
+Pillow>=9.0
