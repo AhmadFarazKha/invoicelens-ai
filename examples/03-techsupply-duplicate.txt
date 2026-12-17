@@ -1,0 +1,14 @@
+Vendor: TechSupply Pakistan (Pvt) Ltd
+Invoice No: INV-2026-1001
+Issue Date: 01 Dec 2026
+Due Date: 31 Dec 2026
+Currency: PKR
+
+Items:
+2 x Wireless Mouse @ PKR 2,500.00 = PKR 5,000.00
+1 x Mechanical Keyboard @ PKR 12,500.00 = PKR 12,500.00
+3 x USB-C Cable @ PKR 800.00 = PKR 2,400.00
+
+Subtotal: PKR 19,900.00
+Tax (18% GST): PKR 3,582.00
+Total: PKR 23,482.00

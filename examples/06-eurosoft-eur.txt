@@ -1,0 +1,12 @@
+Vendor: EuroSoft GmbH
+Invoice No: ES-2026-441
+Issue Date: 10/12/2026
+Due Date: 09/01/2027
+
+5 x Software Licence @ €90.00 = €450.00
+1 x Support Plan @ €120.00 = €120.00
+
+Subtotal: €570.00
+Tax (19% VAT): €108.30
+Discount: €20.00
+Total: €658.30

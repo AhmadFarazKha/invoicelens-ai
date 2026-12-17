@@ -1,0 +1,13 @@
+Vendor: CloudHost Inc
+Invoice Number: INV-2045
+Date: Dec 5, 2026
+Due Date: Jan 4, 2027
+
+Description | Qty | Unit Price | Amount
+Cloud server (monthly) | 1 | $120.00 | $120.00
+Backup storage | 2 | $15.00 | $30.00
+
+Subtotal: $150.00
+Tax (0% VAT): $0.00
+Discount: $10.00
+Amount Due: $140.00

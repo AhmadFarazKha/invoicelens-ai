@@ -1,0 +1,12 @@
+Vendor: Gulf Logistics LLC
+Invoice No: INV-GL-778
+Issue Date: 2026-11-10
+Due Date: 2026-11-25
+Currency: AED
+
+Freight handling 1 @ AED 4,000.00 AED 4,000.00
+Customs clearance 2 @ AED 650.00 AED 1,300.00
+
+Subtotal: AED 5,300.00
+Tax (5% VAT): AED 265.00
+Total: AED 5,900.00

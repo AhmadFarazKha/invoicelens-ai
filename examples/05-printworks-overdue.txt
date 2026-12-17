@@ -1,0 +1,11 @@
+PrintWorks Studio
+Invoice No: PW-091
+Issue Date: 15/09/2026
+Due Date: 30/09/2026
+
+500 x Brochures A4 @ Rs 40.00 = Rs 20,000.00
+4 x Vinyl Banners @ Rs 3,750.00 = Rs 15,000.00
+
+Subtotal: Rs 35,000.00
+Tax (18% GST): Rs 6,300.00
+Grand Total: Rs 41,300.00
